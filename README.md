@@ -2,7 +2,7 @@
 
 A private Telegram inbox bot built with Python, `pyTelegramBotAPI` and SQLite.
 
-🇺🇸 English | [🇮🇷 فارسی](#فارسی)
+[🇺🇸 English](#-english) | [🇮🇷 فارسی](#-فارسی)
 
 ---
 
